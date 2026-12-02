@@ -7,7 +7,7 @@ about:
   latestVersion: "1.17.0"
   latestRelease: "1.17.0"
   latestPrerelease: "1.11.0.rc.1"
-  collectedAt: 2026-12-01T17:56:29Z
+  collectedAt: 2026-12-02T22:36:08Z
 timeline:
   created: 2011-08-14
   lastCommit: 2026-11-15
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-07-06
   lastPrerelease: 2021-08-25
 popularity:
-  star: 14832
+  star: 14833
   watcher: 540
   fork: 2684
   release: 192
@@ -31,7 +31,7 @@ language:
 totalBytes: 2505314
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 3
     openPR: 1
@@ -39,7 +39,7 @@ recent:
     openIssue: 3
     commit: 11
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 4
     openPR: 2
@@ -47,7 +47,7 @@ recent:
     openIssue: 3
     commit: 15
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 4
     openPR: 3
@@ -55,7 +55,7 @@ recent:
     openIssue: 5
     commit: 15
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 1
     mergedPR: 9
     openPR: 3
@@ -63,7 +63,7 @@ recent:
     openIssue: 10
     commit: 42
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 1
     mergedPR: 9
     openPR: 5
@@ -71,11 +71,11 @@ recent:
     openIssue: 20
     commit: 42
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 1
     mergedPR: 9
     openPR: 8
-    closedIssue: 85
+    closedIssue: 83
     openIssue: 96
     commit: 43
 total:
@@ -87,7 +87,7 @@ total:
   commit: 10464
 ---
 path: /home/runner/.x-repo/github.com/CocoaPods/CocoaPods
-collectedAt: 2026-12-01T17:56:40Z
+collectedAt: 2026-12-02T22:36:18Z
 loc:
   Json:
     code: 233865
