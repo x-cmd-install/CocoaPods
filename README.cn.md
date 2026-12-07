@@ -30,8 +30,8 @@ x install CocoaPods
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/12 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 1/12 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -47,7 +47,7 @@ x install CocoaPods
 
 ## 流行度
 
-- **Star**: 14,829 · **Fork**: 2,683 · **开放 issue**: 10,525 · **贡献者**: 325
+- **Star**: 14,830 · **Fork**: 2,682 · **开放 issue**: 10,525 · **贡献者**: 325
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install CocoaPods
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 3 | 2 | 0 | 3 | 11 |
-| last60d | 2026-10-07 | 0 | 4 | 3 | 5 | 3 | 15 |
-| 90d | 2026-09-07 | 0 | 4 | 4 | 8 | 5 | 15 |
-| last180d | 2026-06-09 | 1 | 9 | 4 | 13 | 10 | 42 |
-| 360d | 2025-12-11 | 1 | 9 | 6 | 28 | 19 | 42 |
-| last720d | 2024-12-16 | 1 | 9 | 9 | 83 | 95 | 43 |
+| 30d | 2026-11-07 | 0 | 3 | 2 | 0 | 3 | 11 |
+| last60d | 2026-10-08 | 0 | 4 | 3 | 5 | 3 | 15 |
+| 90d | 2026-09-08 | 0 | 4 | 4 | 8 | 5 | 15 |
+| last180d | 2026-06-10 | 1 | 9 | 4 | 13 | 10 | 42 |
+| 360d | 2025-12-12 | 1 | 9 | 6 | 28 | 19 | 42 |
+| last720d | 2024-12-17 | 1 | 9 | 9 | 82 | 93 | 43 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ CocoaPods 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:44:22Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T09:39:16Z._
