@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,829 · **Forks**: 2,681 · **Open issues**: 10,525 · **Contributors**: 325
+- **Stars**: 14,829 · **Forks**: 2,680 · **Open issues**: 10,524 · **Contributors**: 325
 
 ## Totals (cumulative)
 
-- **Releases**: 192 · **Merged PRs**: 1713 · **Open PRs**: 62 · **Closed issues**: 9769 · **Open issues**: 756 · **Commits**: 10464
+- **Releases**: 192 · **Merged PRs**: 1713 · **Open PRs**: 62 · **Closed issues**: 9768 · **Open issues**: 756 · **Commits**: 10464
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-23 | 0 | 4 | 2 | 2 | 4 | 15 |
-| 90d | 2026-09-23 | 0 | 4 | 3 | 6 | 5 | 15 |
-| last180d | 2026-06-25 | 1 | 9 | 4 | 13 | 8 | 42 |
-| 360d | 2025-12-27 | 1 | 9 | 6 | 26 | 18 | 42 |
-| last720d | 2025-01-01 | 1 | 9 | 9 | 77 | 90 | 43 |
+| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-24 | 0 | 4 | 2 | 2 | 4 | 15 |
+| 90d | 2026-09-24 | 0 | 4 | 3 | 6 | 4 | 15 |
+| last180d | 2026-06-26 | 1 | 9 | 4 | 13 | 8 | 42 |
+| 360d | 2025-12-28 | 1 | 9 | 6 | 26 | 18 | 42 |
+| last720d | 2025-01-02 | 1 | 9 | 9 | 77 | 90 | 43 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for CocoaPods lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:53:54Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:14:15Z._
