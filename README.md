@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,828 · **Forks**: 2,679 · **Open issues**: 10,524 · **Contributors**: 325
+- **Stars**: 14,830 · **Forks**: 2,679 · **Open issues**: 10,524 · **Contributors**: 325
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-27 | 0 | 4 | 3 | 1 | 4 | 15 |
-| 90d | 2026-09-27 | 0 | 4 | 4 | 6 | 4 | 15 |
-| last180d | 2026-06-29 | 1 | 9 | 5 | 13 | 8 | 42 |
-| 360d | 2025-12-31 | 1 | 9 | 7 | 26 | 18 | 42 |
-| last720d | 2025-01-05 | 1 | 9 | 10 | 77 | 90 | 43 |
+| 30d | 2026-11-28 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 4 | 3 | 1 | 4 | 11 |
+| 90d | 2026-09-29 | 0 | 4 | 4 | 6 | 4 | 15 |
+| last180d | 2026-07-01 | 1 | 9 | 5 | 13 | 8 | 15 |
+| 360d | 2026-01-02 | 1 | 9 | 7 | 26 | 18 | 42 |
+| last720d | 2025-01-07 | 1 | 9 | 10 | 77 | 90 | 43 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for CocoaPods lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:02:42Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:53:49Z._
